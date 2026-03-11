@@ -1,0 +1,3 @@
+# Kinemium-Engine-CXX-Recoded
+This is a recode of Kinemium-Engine but in C++
+Dont expect updates here......
